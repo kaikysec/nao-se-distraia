@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Não Se Distraia · organização e foco num app só</title>
+  <meta name="description" content="Projetos com calendário, cursos em árvore, timer de foco e bloqueio de sites e apps enquanto você foca. App para Windows, portátil.">
+  <meta property="og:title" content="Não Se Distraia · organização e foco num app só">
+  <meta property="og:description" content="Você não tem falta de tempo. Tem excesso de distração. Baixe o app para Windows.">
+  <meta property="og:image" content="assets/img/foco.webp">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+  <header class="nav">
+    <a class="brand" href="#topo" aria-label="Não Se Distraia, início"><span data-logo="40"></span><span>não se <span class="hl">distraia</span></span></a>
+    <nav class="nav-links">
+      <a href="#recursos">Recursos</a>
+      <a href="#como">Como começar</a>
+      <a href="#perguntas">Perguntas</a>
+    </nav>
+    <a class="btn primary sm" data-download href="#baixar">Baixar</a>
+  </header>
+
+  <main id="topo">
+    <!-- ============ hero ============ -->
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="kicker"><b>para Windows</b>portátil · sem instalação</div>
+        <h1 class="display">Você não tem falta de tempo. Tem excesso de <span class="hl">distração</span>.</h1>
+        <p class="lead">Projetos com calendário, cursos em árvore, timer de foco e bloqueio de sites e apps <b>só enquanto você foca</b>. Tudo num app só.</p>
+        <div class="cta-row" id="baixar">
+          <a class="btn primary big" data-download href="#">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+            Baixar para Windows
+          </a>
+          <div class="dl-meta"><span data-version>versão mais recente</span><span data-size></span></div>
+        </div>
+        <p class="hint">É um <b>.exe portátil</b>: baixou, abriu. <a href="#perguntas">Por que ele pede administrador?</a></p>
+      </div>
+      <div class="hero-art">
+        <div class="frame tilt"><img src="assets/img/foco.webp" alt="Não Se Distraia com um foco rodando: barra com o timer, calendário do projeto e tarefas do dia" width="1600" height="995"></div>
+        <div class="hero-toy" data-toy="watch:wave:160" data-parallax="-26"></div>
+        <div class="note hand">eu cuido do tempo ↓</div>
+      </div>
+    </section>
+
+    <!-- ============ turma ============ -->
+    <section class="crew wrap" aria-hidden="true">
+      <div class="lineup" data-lineup="hello"></div>
+      <p class="hand crew-cap">a turma que cuida do seu foco</p>
+    </section>
+
+    <!-- ============ recursos ============ -->
+    <section id="recursos" class="features wrap">
+      <article class="feat">
+        <div class="feat-copy">
+          <div class="kicker"><b>01</b>organize</div>
+          <h2 class="display">Cada projeto com o seu <span class="hl">calendário</span>.</h2>
+          <p>Faculdade, cursos, trabalho, freelas. Clique no dia, escreva a tarefa e aperte <kbd>Enter</kbd>. Feriados de São Paulo já vêm marcados, e dias que passaram ficam travados.</p>
+        </div>
+        <div class="feat-art"><div class="frame"><img loading="lazy" src="assets/img/calendario.webp" alt="Calendário mensal do projeto Faculdade com tarefas por dia" width="1600" height="995"></div><div class="feat-toy" data-parallax="-34" data-toy="calendar:grin:130"></div></div>
+      </article>
+
+      <article class="feat flip">
+        <div class="feat-copy">
+          <div class="kicker"><b>02</b>organize o que é grande</div>
+          <h2 class="display">Curso e livro viram uma <span class="hl">árvore</span>.</h2>
+          <p>Seções e aulas no estilo git: você vê de onde veio, onde parou e o que falta. Começou o curso pela seção 3? Começa pela 3. Dê ▶ numa aula para focar nela.</p>
+        </div>
+        <div class="feat-art"><div class="frame"><img loading="lazy" src="assets/img/worktree.webp" alt="Worktree de um curso com seções e aulas em formato de árvore git" width="1600" height="995"></div><div class="feat-toy" data-parallax="-34" data-toy="branch:happy:120"></div></div>
+      </article>
+
+      <article class="feat">
+        <div class="feat-copy">
+          <div class="kicker"><b>03</b>foque</div>
+          <h2 class="display">Um play. Uma tarefa. <span class="hl">Zero</span> enrolação.</h2>
+          <p>O timer só conta quando <b>você</b> aperta ▶. Pausou, ele espera. Parou, a sessão fica salva na tarefa. Minimizou? Se quiser, o tempo fica fixo no canto da tela.</p>
+        </div>
+        <div class="feat-art"><div class="frame"><img loading="lazy" src="assets/img/foco.webp" alt="Barra de foco com timer rodando e botões de pausar e parar" width="1600" height="995"></div><div class="feat-toy" data-parallax="-34" data-toy="watch:focus:130"></div></div>
+      </article>
+
+      <article class="feat flip">
+        <div class="feat-copy">
+          <div class="kicker"><b>04</b>proteja seu foco</div>
+          <h2 class="display">Durante o foco, a distração <span class="hl">não abre</span>.</h2>
+          <p>Sites, apps, arquivos e pastas ficam bloqueados <b>só enquanto o timer roda</b>. Tentou abrir? O Trava aparece e te manda de volta. Para tirar algo da lista, só com a sua senha.</p>
+        </div>
+        <div class="feat-art"><div class="frame"><img loading="lazy" src="assets/img/bloqueios.webp" alt="Lista de bloqueio com sites, aplicativos e pastas" width="1600" height="995"></div><div class="frame pop" data-parallax="-22"><img loading="lazy" src="assets/img/tela-bloqueio.webp" alt="Tela de bloqueio: youtube.com está bloqueado, volte para a sua tarefa" width="1100" height="928"></div></div>
+      </article>
+
+      <article class="feat">
+        <div class="feat-copy">
+          <div class="kicker"><b>05</b>evolua</div>
+          <h2 class="display">Veja para onde o seu tempo <span class="hl">foi</span>.</h2>
+          <p>Horas focadas, projetos que mais renderam, tarefas mais longas e distrações barradas. O Foquinho muda de humor com a sua semana e aponta o que melhorar.</p>
+        </div>
+        <div class="feat-art"><div class="frame"><img loading="lazy" src="assets/img/desempenho.webp" alt="Painel de desempenho com pontuação, tempo focado e projetos" width="1600" height="995"></div><div class="feat-toy" data-parallax="-34" data-toy="chart:grin:120"></div></div>
+      </article>
+    </section>
+
+    <!-- ============ como começar ============ -->
+    <section id="como" class="steps wrap">
+      <div class="kicker center">como começar</div>
+      <h2 class="display center">Três passos e você já está <span class="hl">focando</span>.</h2>
+      <ol class="step-grid">
+        <li class="card"><span class="num">1</span><h3>Baixe o .exe</h3><p>Um arquivo só, sem instalador. Guarde onde quiser, como na Área de Trabalho.</p></li>
+        <li class="card"><span class="num">2</span><h3>Abra e permita</h3><p>O Windows pede permissão de administrador: é ela que deixa o app bloquear sites e apps durante o foco.</p></li>
+        <li class="card"><span class="num">3</span><h3>Crie e dê play</h3><p>Crie um projeto, escolha o dia, escreva a tarefa e aperte ▶. Uma apresentação rápida te guia no primeiro acesso.</p></li>
+      </ol>
+    </section>
+
+    <!-- ============ perguntas ============ -->
+    <section id="perguntas" class="faq wrap">
+      <div class="kicker center">perguntas</div>
+      <h2 class="display center">Antes de <span class="hl">baixar</span></h2>
+      <div class="faq-list">
+        <details open><summary>Por que o app pede permissão de administrador?</summary>
+          <p>Para bloquear sites o app ajusta o arquivo <code>hosts</code> do Windows, e para bloquear apps e pastas ele fecha programas e muda permissões. Isso só é possível como administrador. Tudo é desfeito quando você clica em Parar, e também ao abrir o app de novo se ele tiver sido fechado no meio de um foco.</p></details>
+        <details><summary>O Windows mostrou “O Windows protegeu o computador”. E agora?</summary>
+          <p>Isso aparece com apps novos que ainda não têm assinatura digital paga. Clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>. Todas as versões oficiais ficam publicadas na página de versões do GitHub.</p></details>
+        <details><summary>Fica bloqueando o tempo todo?</summary>
+          <p>Não. Os bloqueios só valem <b>enquanto um foco está rodando</b>. Fora disso, tudo fica liberado.</p></details>
+        <details><summary>Meus dados vão para algum lugar?</summary>
+          <p>Não. Projetos, tarefas e tempos ficam só no seu computador, na pasta <code>%APPDATA%</code>. A senha é guardada como hash. Nada é enviado para a internet; o app só consulta o GitHub para saber se saiu versão nova.</p></details>
+        <details><summary>Como eu atualizo?</summary>
+          <p>Quando sair uma versão nova, o próprio app avisa com um botão <b>Baixar</b>. É só usar o .exe novo no lugar do antigo: seus dados continuam onde estavam.</p></details>
+        <details><summary>Funciona no Mac ou no Linux?</summary>
+          <p>Por enquanto, só no Windows 10 e 11.</p></details>
+      </div>
+    </section>
+
+    <!-- ============ CTA final ============ -->
+    <section class="final wrap">
+      <div class="final-card">
+        <h2 class="display">Organize. Aperte play. <span class="hl">Não se distraia.</span></h2>
+        <a class="btn primary big" data-download href="#">Baixar para Windows</a>
+        <div class="dl-meta center"><span data-version>versão mais recente</span><span data-size></span></div>
+        <div class="lineup sm" data-lineup="done"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot wrap">
+    <div class="brand"><span data-logo="32"></span><span>não se <span class="hl">distraia</span></span></div>
+    <div class="foot-links">
+      <a data-releases href="#">Todas as versões</a>
+    </div>
+    <p class="muted">Seus dados ficam só no seu computador.</p>
+  </footer>
+
+  <script src="assets/mascots.js"></script>
+  <script src="assets/toys.js"></script>
+  <script src="site.js"></script>
+</body>
+</html>
