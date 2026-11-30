@@ -6,6 +6,27 @@ const REPO = 'kaikysec/nao-se-distraia';
 const RELEASES = `https://github.com/${REPO}/releases`;
 const LATEST = `${RELEASES}/latest`;
 
+// contador de visitas sem cookies (GoatCounter). Vazio = desligado. O código é o nome da conta: https://CODIGO.goatcounter.com
+const GOATCOUNTER = '';
+// formulário de opinião (Tally ou Google Forms). Vazio = os links "Dar opinião" ficam escondidos.
+// É o mesmo link do app (FEEDBACK_URL em main.js).
+const FEEDBACK = '';
+
+// ---------- contador ----------
+// o aviso "Este site só conta visitas, sem cookies" do rodapé só aparece com o contador ligado
+if (GOATCOUNTER) document.querySelectorAll('[data-gc-note]').forEach((el) => { el.hidden = false; });
+if (GOATCOUNTER && !/^(localhost|127\.|\[::1\])/.test(location.hostname) && location.protocol === 'https:') {
+  const gc = document.createElement('script');
+  gc.async = true;
+  gc.src = 'https://gc.zgo.at/count.js';
+  gc.dataset.goatcounter = `https://${GOATCOUNTER}.goatcounter.com/count`;
+  document.head.appendChild(gc);
+}
+// evento: conta o clique (ex.: "baixar-hero", "opiniao-rodape"); sem contador carregado, não faz nada
+function track(name, title) {
+  if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: name, title, event: true });
+}
+
 // ---------- mascotes ----------
 document.querySelectorAll('[data-logo]').forEach((el) => { el.innerHTML = logoMark(+el.dataset.logo); });
 document.querySelectorAll('[data-toy]').forEach((el) => {
@@ -24,10 +45,21 @@ document.querySelectorAll('[data-lineup]').forEach((el) => {
 
 // ---------- links fixos ----------
 document.querySelectorAll('[data-releases]').forEach((a) => { a.href = RELEASES; });
+if (/^https:\/\/(tally\.so\/r\/|forms\.gle\/|docs\.google\.com\/forms\/)/.test(FEEDBACK)) {
+  document.querySelectorAll('[data-feedback]').forEach((a) => {
+    a.href = FEEDBACK;
+    a.hidden = false;
+    a.addEventListener('click', () => track(`opiniao-${a.dataset.feedback}`, 'Dar opinião'));
+  });
+  document.querySelectorAll('[data-feedback-box]').forEach((el) => { el.hidden = false; });
+}
 
 // ---------- download: aponta direto para o .exe da última versão ----------
 const dl = document.querySelectorAll('[data-download]');
-dl.forEach((a) => { a.href = LATEST; });
+dl.forEach((a) => {
+  a.href = LATEST;
+  a.addEventListener('click', () => track(`baixar-${a.dataset.download || 'botao'}`, 'Baixar'));
+});
 const fmtSize = (b) => (b > 1e6 ? `${(b / 1048576).toFixed(0)} MB` : `${Math.round(b / 1024)} KB`);
 
 fetch(`https://api.github.com/repos/${REPO}/releases/latest`, { headers: { Accept: 'application/vnd.github+json' } })

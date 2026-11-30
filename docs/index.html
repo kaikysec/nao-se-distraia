@@ -5,9 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Não Se Distraia · organização e foco num app só</title>
   <meta name="description" content="Projetos com calendário, cursos em árvore, timer de foco e bloqueio de sites e apps enquanto você foca. App para Windows, portátil.">
+  <link rel="canonical" href="https://kaikysec.github.io/nao-se-distraia/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kaikysec.github.io/nao-se-distraia/">
+  <meta property="og:site_name" content="Não Se Distraia">
+  <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="Não Se Distraia · organização e foco num app só">
   <meta property="og:description" content="Você não tem falta de tempo. Tem excesso de distração. Baixe o app para Windows.">
-  <meta property="og:image" content="assets/img/foco.webp">
+  <meta property="og:image" content="https://kaikysec.github.io/nao-se-distraia/assets/img/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Foquinho, o cronômetro mascote, ao lado do slogan: Você não tem falta de tempo. Tem excesso de distração.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Não Se Distraia · organização e foco num app só">
+  <meta name="twitter:description" content="Você não tem falta de tempo. Tem excesso de distração. Baixe o app para Windows.">
+  <meta name="twitter:image" content="https://kaikysec.github.io/nao-se-distraia/assets/img/og.png">
   <link rel="icon" href="assets/img/favicon.png">
   <link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="site.css">
@@ -22,7 +35,7 @@
       <a href="#como">Como começar</a>
       <a href="#perguntas">Perguntas</a>
     </nav>
-    <a class="btn primary sm" data-download href="#baixar">Baixar</a>
+    <a class="btn primary sm" data-download="topo" href="#baixar">Baixar</a>
   </header>
 
   <main id="topo">
@@ -33,11 +46,11 @@
         <h1 class="display">Você não tem falta de tempo. Tem excesso de <span class="hl">distração</span>.</h1>
         <p class="lead">Projetos com calendário, cursos em árvore, timer de foco e bloqueio de sites e apps <b>só enquanto você foca</b>. Tudo num app só.</p>
         <div class="cta-row" id="baixar">
-          <a class="btn primary big" data-download href="#">
+          <a class="btn primary big" data-download="hero" href="#">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
             Baixar para Windows
           </a>
-          <div class="dl-meta"><span data-version>versão mais recente</span><span data-size></span></div>
+          <div class="dl-meta"><span class="promo">Grátis por tempo limitado</span><span data-version>versão mais recente</span><span data-size></span></div>
         </div>
         <p class="hint">É um <b>.exe portátil</b>: baixou, abriu. <a href="#perguntas">Por que ele pede administrador?</a></p>
       </div>
@@ -120,6 +133,8 @@
       <div class="faq-list">
         <details open><summary>Por que o app pede permissão de administrador?</summary>
           <p>Para bloquear sites o app ajusta o arquivo <code>hosts</code> do Windows, e para bloquear apps e pastas ele fecha programas e muda permissões. Isso só é possível como administrador. Tudo é desfeito quando você clica em Parar, e também ao abrir o app de novo se ele tiver sido fechado no meio de um foco.</p></details>
+        <details><summary>É grátis?</summary>
+          <p>Sim, durante a <b>promoção de lançamento</b>: por tempo limitado, o app está grátis para todo mundo, sem cadastro e sem cartão. O prazo da promoção e o que vem depois dela serão avisados aqui no site e dentro do app, com antecedência.</p></details>
         <details><summary>O Windows mostrou “O Windows protegeu o computador”. E agora?</summary>
           <p>Isso aparece com apps novos que ainda não têm assinatura digital paga. Clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>. Todas as versões oficiais ficam publicadas na página de versões do GitHub.</p></details>
         <details><summary>Fica bloqueando o tempo todo?</summary>
@@ -130,6 +145,8 @@
           <p>Quando sair uma versão nova, o próprio app avisa com um botão <b>Baixar</b>. É só usar o .exe novo no lugar do antigo: seus dados continuam onde estavam.</p></details>
         <details><summary>Funciona no Mac ou no Linux?</summary>
           <p>Por enquanto, só no Windows 10 e 11.</p></details>
+        <details data-feedback-box hidden><summary>Achei um problema ou tenho uma ideia. Onde eu falo?</summary>
+          <p>No formulário rápido: <a data-feedback="faq" href="#" target="_blank" rel="noopener">Dar opinião</a>. Leva 1 minuto e ajuda a decidir o que vem na próxima versão. Dentro do app ele também fica em Configurações › Geral.</p></details>
       </div>
     </section>
 
@@ -137,8 +154,8 @@
     <section class="final wrap">
       <div class="final-card">
         <h2 class="display">Organize. Aperte play. <span class="hl">Não se distraia.</span></h2>
-        <a class="btn primary big" data-download href="#">Baixar para Windows</a>
-        <div class="dl-meta center"><span data-version>versão mais recente</span><span data-size></span></div>
+        <a class="btn primary big" data-download="final" href="#">Baixar para Windows</a>
+        <div class="dl-meta center"><span class="promo">Grátis por tempo limitado</span><span data-version>versão mais recente</span><span data-size></span></div>
         <div class="lineup sm" data-lineup="done"></div>
       </div>
     </section>
@@ -148,8 +165,9 @@
     <div class="brand"><span data-logo="32"></span><span>não se <span class="hl">distraia</span></span></div>
     <div class="foot-links">
       <a data-releases href="#">Todas as versões</a>
+      <a data-feedback="rodape" href="#" target="_blank" rel="noopener" hidden>Dar opinião</a>
     </div>
-    <p class="muted">Seus dados ficam só no seu computador.</p>
+    <p class="muted">Seus dados ficam só no seu computador.<span data-gc-note hidden> Este site só conta visitas, sem cookies.</span></p>
   </footer>
 
   <script src="assets/mascots.js"></script>
