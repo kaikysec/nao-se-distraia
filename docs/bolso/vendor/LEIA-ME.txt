@@ -1,0 +1,6 @@
+Bibliotecas de terceiros usadas pelo Foco de bolso (copiadas sem alteração):
+
+- qrcode.js: qrcode-generator 2.0.4, (c) 2009 Kazuhiko Arase, licença MIT (cabeçalho no próprio arquivo).
+  https://github.com/kazuhikoarase/qrcode-generator
+- jsQR.js: jsQR 1.4.0, (c) Cosmo Wolfe, licença Apache-2.0 (texto em LICENSE-jsQR.txt).
+  https://github.com/cozmo/jsQR
